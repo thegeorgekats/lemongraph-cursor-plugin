@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "lemongraph": {
+      "url": "https://api.lemongraph.dev/mcp"
+    }
+  }
+}

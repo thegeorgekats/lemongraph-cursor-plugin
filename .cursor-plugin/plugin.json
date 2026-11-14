@@ -1,0 +1,10 @@
+{
+  "name": "lemongraph",
+  "description": "Read your Lemongraph plan for today, add and complete tasks and approve the suggestions waiting for you.",
+  "version": "1.0.0",
+  "author": { "name": "Lemongraph", "email": "hey@lemongraph.dev" },
+  "homepage": "https://www.lemongraph.dev",
+  "license": "MIT",
+  "keywords": ["productivity", "tasks", "to-do", "mcp"],
+  "logo": "assets/logo.png"
+}
