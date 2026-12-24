@@ -1,9 +1,9 @@
 {
   "name": "lemongraph",
-  "description": "Read your Lemongraph plan for today, add and complete tasks and approve the suggestions waiting for you.",
-  "version": "1.0.0",
+  "description": "Personal task manager and shared context for AI agents. Action items with quotes and people notes.",
+  "version": "1.0.1",
   "author": { "name": "Lemongraph", "email": "hey@lemongraph.dev" },
-  "homepage": "https://www.lemongraph.dev",
+  "homepage": "https://www.lemongraph.dev/docs/mcp/reference",
   "license": "MIT",
   "keywords": ["productivity", "tasks", "to-do", "mcp"],
   "logo": "assets/logo.png"
