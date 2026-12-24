@@ -2,7 +2,7 @@
 
 [![Lemongraph MCP connector](https://glama.ai/mcp/connectors/dev.lemongraph/lemongraph/badges/score.svg)](https://glama.ai/mcp/connectors/dev.lemongraph/lemongraph)
 
-Connect Cursor to [Lemongraph](https://www.lemongraph.dev), a personal task manager and shared context for AI agents. Ask Cursor what requires focus in Today, open an action item with exact quotes and people notes attached, add or complete an item or approve suggestions waiting for you.
+Connect Cursor to [Lemongraph](https://www.lemongraph.dev), a personal task manager and shared context for AI agents. Ask Cursor what requires focus in Today and open any action item with exact quotes and people notes attached. It can also add an item, mark one done or approve suggestions waiting for you.
 
 The plugin connects to the hosted Lemongraph MCP server at `https://api.lemongraph.dev/mcp` over Streamable HTTP. The first time you use it, Cursor opens a browser sign in so you can connect your Lemongraph account with OAuth.
 
